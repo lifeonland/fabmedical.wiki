@@ -23,3 +23,14 @@ In the current situation, the conference sites are hosted on-premises with the f
 ## Introduction
 
 Collaborate to use the different services of Azure, GitHub, and Azure DevOps to design an architectural roadmap and DevOps implementation plan for Fabrikam Medical.
+
+### Learning Objectives
+
+- Integration with Azure Boards
+- Working with GitHub Codespaces
+- GitHub Flow
+- GitHub Container Registry
+- Using Docker and Docker Compose
+- Deploy Solution to Azure WebApp with Containers
+- Using GitHub Actions
+- Using Azure DevOps Pipelines
