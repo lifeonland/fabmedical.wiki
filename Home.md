@@ -6,6 +6,12 @@ The VP of Engineering at Fabrikam, Susan Withers, has a team of 12 developers w
 
 In the current situation, the conference sites are hosted on-premises with the following topology and platform requirements.
 
+- The conference websites are built with the **MEAN** stack (Mongo, Express, Angular, Node.js)
+- Websites and APIs are hosted on Linux machines
+- MongoDB is also running on a separate cluster of Linux machines
+
+
+
 
 
 
